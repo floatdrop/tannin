@@ -4,6 +4,8 @@
 ![Coverage](https://img.shields.io/badge/Coverage-67.5%25-yellow)
 [![Go Report Card](https://goreportcard.com/badge/github.com/floatdrop/tannin)](https://goreportcard.com/report/github.com/floatdrop/tannin)
 
+> [!CAUTION]
+> This repository is archived. Eviction implementations moved to [evict](https://github.com/floatdrop/evict) library.
 
 Tannin is implementation of [W-TinyLRU](https://arxiv.org/pdf/1512.00727.pdf) cache, that was implemented in [Caffeine](https://github.com/ben-manes/caffeine) as eviction policy. Later it was adopted to [Ristretto](https://github.com/dgraph-io/ristretto) cache library.
 
